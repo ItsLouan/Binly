@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <strong>English</strong> ·
+  <a href="./README.ru.md"><strong>Русский</strong></a> ·
+  <a href="./README.zh-CN.md"><strong>中文</strong></a>
+</p>
+
+<p align="center">
   <a href="#key-capabilities"><strong>Capabilities</strong></a> ·
   <a href="#quick-start"><strong>Quick Start</strong></a> ·
   <a href="#project-structure"><strong>Structure</strong></a> ·
@@ -21,6 +27,7 @@
   <img alt="Language" src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square" />
   <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=flat-square" />
   <img alt="Dependencies" src="https://img.shields.io/badge/runtime-Zero%20Deps%20(175%20KB)-1b8a5a?style=flat-square" />
+  <img alt="Docs" src="https://img.shields.io/badge/docs-EN%20%7C%20RU%20%7C%20CN-8b7ae8?style=flat-square" />
   <img alt="Build" src="https://img.shields.io/badge/MSVC-%2FW4%20%2FWX%20%2Fguard%3Acf-6d5bd0?style=flat-square" />
   <img alt="License" src="https://img.shields.io/badge/license-MIT-5a5d59?style=flat-square" />
 </p>
