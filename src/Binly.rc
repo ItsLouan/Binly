@@ -1,0 +1,38 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP         ICON "assets/app.ico"
+IDI_EMPTY_DARK  ICON "assets/empty-dark.ico"
+IDI_FULL_DARK   ICON "assets/full-dark.ico"
+IDI_EMPTY_LIGHT ICON "assets/empty-light.ico"
+IDI_FULL_LIGHT  ICON "assets/full-light.ico"
+
+1 RT_MANIFEST "src/Binly.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "ItsLouan"
+            VALUE "FileDescription", "Binly"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "Binly"
+            VALUE "OriginalFilename", "Binly.exe"
+            VALUE "ProductName", "Binly"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

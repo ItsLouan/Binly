@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-x64:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Release (MSVC x64)
+        run: cmd /c build-release.cmd
+
+      - name: Verify Binary
+        shell: pwsh
+        run: |
+          $exe = "build\Release\Binly.exe"
+          if (-not (Test-Path $exe)) { throw "Missing $exe" }
+          $size = (Get-Item $exe).Length
+          Write-Host "Built Binly.exe ($size bytes)"
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Binly-win64
+          path: build/Release/Binly.exe
+          if-no-files-found: error
